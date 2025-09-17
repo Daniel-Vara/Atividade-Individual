@@ -1,0 +1,62 @@
+<!DOCTYPE html> 
+<html lang="pt-br"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Ficha Cadastral</title> 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Ficha de Informações</h1> 
+    <h2>Cadastro do Novo usuário</h2> 
+    <div class="Ficha1"> </div>
+   <div class="Ficha2">   </div> 
+     <script> /*Estou iniciando o códgio JavaScript*/
+     
+        const fichaCadastral = { /*Criei um objeto chamado fichaCadastral, para obter as informções das pessoas*/
+            nome: window.prompt("Digite seu nome completo"), /*Criei uma propriedade chamada nome, que vai receber o nome digitado no prompt*/
+            idade: Number.parseInt(window.prompt("Digite sua idade")), /*Criei uma propriedade chamada idade, que vai receber a idade digitada no prompt e converter para número inteiro*/
+            endereço: { /*Criei um objeto aninhado chamada endereço, que é um objeto que vai conter as informações do endereço*/
+                rua: window.prompt("Digite a Sua Rua"), /*Criei uma propriedade chamada rua, que vai receber a rua digitada no prompt*/
+                número: window.prompt("Digite o número da sua casa"), /*Criei uma propriedade chamada número, que vai receber o número da casa digitada no prompt*/
+                bairro: window.prompt("Digite o seu Bairro"), /*Criei uma propriedade chamada bairro, que vai receber o bairro digitado no prompt*/
+                cidade: window.prompt("Digite a sua Cidade"), /*Criei uma propriedade chamada cidade, que vai receber a cidade digitada no prompt*/
+                cep: window.prompt("Digite o seu CEP"), /*Criei uma propriedade chamada cep, que vai receber o cep digitado no prompt*/
+            },
+            telefones:{ /*Criei um objeto aninhado chamada telefones, que é um objeto que vai conter as informações dos telefones*/
+                principal: window.prompt("Digite o seu telefone principal com DDD"), /*Criei uma propriedade chamada principal, que vai receber o telefone principal digitado no prompt*/
+                emergencia: window.prompt("Digite o telefone de emergência com DDD"), /*Criei uma propriedade chamada emergencia, que vai receber o telefone de emergência digitado no prompt*/
+            }
+         }
+
+
+
+         document.write(`Nome: ${fichaCadastral.nome} <br>`); /*Estou escrevendo na página o nome digitado no prompt*/
+         document.write(`Idade: ${fichaCadastral.idade} <br>`); /*Estou escrevendo na página a idade digitada no prompt*/
+         document.write(`Rua: ${fichaCadastral.endereço.rua} <br>`);    /*Estou escrevendo na página a rua digitada no prompt*/
+         document.write(`Número: ${fichaCadastral.endereço.número} <br>`); /*Estou escrevendo na página o número da casa digitada no prompt*/
+         document.write(`Bairro: ${fichaCadastral.endereço.bairro} <br>`); /*Estou escrevendo na página o bairro digitado no prompt*/
+         document.write(`Cidade: ${fichaCadastral.endereço.cidade} <br>`); /*Estou escrevendo na página a cidade digitada no prompt*/
+         document.write(`CEP: ${fichaCadastral.endereço.cep} <br>`); /*Estou escrevendo na página o cep digitado no prompt*/
+         document.write(`Telefone Principal: ${fichaCadastral.telefones.principal} <br>`); /*Estou escrevendo na página o telefone principal digitado no prompt*/
+         document.write(`Telefone de Emergência: ${fichaCadastral.telefones.emergencia} <br> <br> <br> <br>`); /*Estou escrevendo na página o telefone de emergência digitado no prompt, e deixando um espaço para o q vai aparecer do if e else*/
+      
+       if (fichaCadastral.idade - 50 >= 0) { /*Estou criando uma estrutura condicional, que verifica se a idade é maior ou igual a 50 após subtrair a variável idade de 50*/
+        document.write("Esse ano você ganha férias!"); /*Se for verdadeiro, vai aparecer essa mensagem na tela*/
+       } else { /*Se for falso, vai aparecer a mensagem abaixo*/
+        var falta = 50 - fichaCadastral.idade; /*Criei uma variável chamada falta, que vai receber o resultado da subtração de 50 menos a idade digitada no prompt*/
+        document.write(`Faltam ${falta} anos para você ganhar férias!`); /*Estou escrevendo na página quantos anos faltam para a pessoa ganhar férias*/
+       }
+
+      
+         
+    </script> 
+   
+         
+
+
+  
+   
+</body>
+</html>

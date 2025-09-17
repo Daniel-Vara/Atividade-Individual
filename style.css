@@ -1,0 +1,27 @@
+
+
+body /*Estou selecionando o body do HTML*/{
+    background-color: #fce7c5; /*Define o Background padrão da página*/
+    
+    
+}
+
+.Ficha1 /*Estou selecionando a classe Ficha1 do HTML*/{
+    position: absolute; /*Define a posição como absoluta, ou seja, independente de outros elementos, ele vai ficar na posição q eu definiar*/
+    border: solid black; /*Define a borda como sólida, ou seja, uma linha contínua, e define a cor dela como preta*/
+    width: 400px; /*Define a largura como 400 pixels*/
+    height: 180px; /*Define a altura como 180 pixels*/
+    margin-left: -5px; /*Define a margem esquerda como -5 pixels, ou seja, ele vai sair 5 pixels para fora da tela*/
+    margin-top: -5px; /*Define a margem superior como -5 pixels, ou seja, ele vai sair 5 pixels para fora da tela*/
+}
+
+
+.Ficha2 /*Estou selecionando a classe Ficha2 do HTML*/{
+    position: absolute; /*Dfine a posição como absoluta, ou seja, independente de outros elementos, ele vai ficar na posição q eu definiar*/
+    border: solid black;   /*Define a borda como sólida, ou seja, uma linha contínua, e define a cor dela como preta*/
+    width: 400px; /*Define a largura como 400 pixels*/
+    height: 50px; /*Define a altura como 50 pixels*/
+    margin-left: -5px; /*Define a margem esquerda como -5 pixels, ou seja, ele vai sair 5 pixels para fora da tela*/
+     margin-top: 210px; /*Define a margem superior como 210 pixels, ou seja, ele vai entrar 210 pixels para dentro da tela*/
+    
+}
